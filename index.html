@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F9F6F1" />
+  <title>DNA DriCorpus — Caderno de Reflexões</title>
+  <meta name="description" content="Livro digital do evento DNA DriCorpus." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+      <div class="brand-mini">DNA DriCorpus</div>
+      <div class="progress-wrap" aria-label="Progresso da jornada">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <span id="progressText">1 / 12</span>
+      </div>
+      <button class="icon-btn" id="fullscreenBtn" aria-label="Tela cheia">⛶</button>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+      <button class="close-menu" id="closeMenu" aria-label="Fechar menu">×</button>
+      <p class="eyebrow">Jornada</p>
+      <nav id="navList"></nav>
+      <button class="secondary-btn" id="printBtn">Salvar em PDF</button>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <main class="book" id="book">
+
+      <section class="page cover active" data-title="Capa">
+        <div class="glow"></div>
+        <svg class="butterfly large" viewBox="0 0 300 220" aria-hidden="true">
+          <path d="M148 109C116 28 36 26 28 90c-6 48 62 66 120 26M152 109c32-81 112-83 120-19 6 48-62 66-120 26M150 105v78M150 113c-12 8-20 18-26 31M150 113c12 8 20 18 26 31" />
+        </svg>
+        <div class="cover-content">
+          <p class="eyebrow">Caderno de Reflexões</p>
+          <h1>DNA <span>DriCorpus</span></h1>
+          <div class="divider"></div>
+          <p class="manifesto-line">Uma <strong>nova</strong> cultura.</p>
+          <p class="manifesto-line">Uma <strong>nova</strong> experiência.</p>
+          <p class="manifesto-line">Um <strong>novo</strong> capítulo.</p>
+          <button class="primary-btn next-trigger">Começar jornada</button>
+        </div>
+      </section>
+
+      <section class="page split" data-title="Bem-vinda">
+        <div class="copy">
+          <p class="eyebrow">Bem-vinda</p>
+          <h2>Hoje você não recebeu uma apostila.</h2>
+          <p>Recebeu o início de uma <span class="gold">jornada</span>.</p>
+          <p>Este caderno é seu. Escreva. Reflita. Questione. Sonhe.</p>
+          <p>Porque cultura não é algo que aprendemos. É algo que <span class="gold">escolhemos viver</span>.</p>
+        </div>
+        <div class="visual halo-card">
+          <div class="halo"></div>
+          <svg class="butterfly medium" viewBox="0 0 300 220">
+            <path d="M148 109C116 28 36 26 28 90c-6 48 62 66 120 26M152 109c32-81 112-83 120-19 6 48-62 66-120 26M150 105v78M150 113c-12 8-20 18-26 31M150 113c12 8 20 18 26 31" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="page quote-page" data-title="Transformação">
+        <blockquote>
+          “Toda transformação começa quando alguém decide
+          <span class="gold">fazer diferente</span>.”
+        </blockquote>
+      </section>
+
+      <section class="page reflection" data-title="Nossa História">
+        <div>
+          <p class="eyebrow">Experiência 1</p>
+          <h2>Nossa <span class="gold">História</span></h2>
+          <p class="lead">Toda grande empresa nasce de um sonho. Mas só permanece viva quando outras pessoas passam a acreditar nele.</p>
+        </div>
+        <label class="prompt">O que mais me marcou na história da DriCorpus?</label>
+        <textarea placeholder="Escreva aqui..."></textarea>
+      </section>
+
+      <section class="page reflection" data-title="Por que Evoluímos">
+        <div>
+          <p class="eyebrow">Experiência 2</p>
+          <h2>Por que <span class="gold">evoluímos?</span></h2>
+          <p class="lead">Evoluir é escolher entregar mais cuidado, mais experiência e mais transformação.</p>
+        </div>
+        <label class="prompt">Em que área da minha vida eu também preciso evoluir?</label>
+        <textarea placeholder="Escreva aqui..."></textarea>
+      </section>
+
+      <section class="page dna-page" data-title="Nosso DNA">
+        <p class="eyebrow">Experiência 3</p>
+        <h2>Nosso <span class="gold">DNA</span></h2>
+        <div class="dna-orbit">
+          <div class="dna-center">DNA</div>
+          <span style="--a:0deg">História</span>
+          <span style="--a:51deg">Crença</span>
+          <span style="--a:102deg">Ícones</span>
+          <span style="--a:153deg">Palavras</span>
+          <span style="--a:204deg">Rituais</span>
+          <span style="--a:255deg">Legado</span>
+          <span style="--a:306deg">Inimigos</span>
+        </div>
+        <label class="prompt">Qual pilar representa melhor quem eu sou hoje?</label>
+        <textarea placeholder="Escreva aqui..."></textarea>
+      </section>
+
+      <section class="page cards-page" data-title="Nossa Experiência">
+        <p class="eyebrow">O DNA na prática</p>
+        <h2>Nossa <span class="gold">Experiência</span></h2>
+        <div class="cards">
+          <article><span>01</span><h3>Aparência</h3><p>Postura, cuidado e presença.</p></article>
+          <article><span>02</span><h3>Atendimento</h3><p>Olho no olho, escuta e acolhimento.</p></article>
+          <article><span>03</span><h3>Ambiente</h3><p>Detalhes que fazem a paciente respirar.</p></article>
+          <article><span>04</span><h3>Momento UAU</h3><p>O detalhe que transforma uma experiência em memória.</p></article>
+        </div>
+        <label class="prompt">O que depende de mim para encantar uma paciente?</label>
+        <textarea placeholder="Escreva aqui..."></textarea>
+      </section>
+
+      <section class="page iceberg-page" data-title="DNA Invisível">
+        <div class="iceberg">
+          <div class="tip">
+            <strong>A paciente vê</strong>
+            <span>Uniforme · Clínica · Café · Aroma · Atendimento</span>
+          </div>
+          <div class="base">
+            <strong>O que sustenta tudo</strong>
+            <span>Cultura · Valores · Treinamento · Organização · Amor · Padrão · Excelência</span>
+          </div>
+        </div>
+        <div class="ice-copy">
+          <p class="eyebrow">O DNA invisível</p>
+          <h2>O cliente não vê nosso DNA.</h2>
+          <p>Ele apenas sente.</p>
+          <p>E quando sente... <span class="gold">volta e indica.</span></p>
+        </div>
+      </section>
+
+      <section class="page reflection" data-title="Liderança">
+        <div>
+          <p class="eyebrow">Liderança</p>
+          <h2>O exemplo vem <span class="gold">primeiro</span>.</h2>
+          <p class="lead">Liderança não é um cargo. É a escolha diária de viver aquilo que esperamos das outras pessoas.</p>
+        </div>
+        <label class="prompt">Que tipo de exemplo quero deixar todos os dias?</label>
+        <textarea placeholder="Escreva aqui..."></textarea>
+      </section>
+
+      <section class="page future-page" data-title="Mapa do Futuro">
+        <p class="eyebrow">Experiência 4</p>
+        <h2>Meu <span class="gold">Mapa do Futuro</span></h2>
+        <div class="roadmap">
+          <div class="road"></div>
+          <div class="stop s1"><b>Hoje</b><small>Quem sou agora?</small></div>
+          <div class="stop s2"><b>Primeiro passo</b><small>O que começo?</small></div>
+          <div class="stop s3"><b>Nova habilidade</b><small>O que preciso aprender?</small></div>
+          <div class="stop s4"><b>Meu futuro</b><small>Quem quero me tornar?</small></div>
+        </div>
+        <textarea placeholder="Desenhe ou escreva sua jornada..."></textarea>
+      </section>
+
+      <section class="page reflection" data-title="Meu Compromisso">
+        <div>
+          <p class="eyebrow">Compromisso</p>
+          <h2>Depois deste encontro...</h2>
+          <p class="lead">Eu escolho viver o DNA DriCorpus em cada detalhe.</p>
+        </div>
+        <label class="prompt">Meu compromisso a partir de hoje é:</label>
+        <textarea placeholder="Escreva aqui..."></textarea>
+        <div class="signature-row">
+          <span>Assinatura</span><span>Data</span>
+        </div>
+      </section>
+
+      <section class="page finale" data-title="Encerramento">
+        <svg class="butterfly medium" viewBox="0 0 300 220">
+          <path d="M148 109C116 28 36 26 28 90c-6 48 62 66 120 26M152 109c32-81 112-83 120-19 6 48-62 66-120 26M150 105v78M150 113c-12 8-20 18-26 31M150 113c12 8 20 18 26 31" />
+        </svg>
+        <h2>O DNA não está nas paredes.</h2>
+        <p>Ele vive nas <span class="gold">pessoas</span>.</p>
+        <button class="primary-btn" id="finishBtn">Concluir minha jornada</button>
+        <div class="success" id="successMessage">
+          <strong>Jornada concluída.</strong>
+          <span>Agora o DNA DriCorpus vive em você.</span>
+        </div>
+      </section>
+
+    </main>
+
+    <button class="nav-arrow prev" id="prevBtn" aria-label="Página anterior">‹</button>
+    <button class="nav-arrow next" id="nextBtn" aria-label="Próxima página">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
